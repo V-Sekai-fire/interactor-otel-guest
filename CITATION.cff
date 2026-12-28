@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "interactor-otel-guest"
+abstract: "Spans, metrics and logs as OTLP/JSON bodies, built in a sandbox guest. It ports the engine's open_telemetry module; the host sends the bodies."
+type: software
+authors:
+  - family-names: "Lee"
+    given-names: "K. S. Ernest (iFire)"
+license: MIT
+repository-code: "https://github.com/V-Sekai-fire/interactor-otel-guest"
