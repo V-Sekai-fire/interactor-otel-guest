@@ -6,7 +6,7 @@ Spans, metrics and logs as OTLP/JSON bodies, built in a sandbox guest. It ports 
 
 A host that runs sandbox guests can report spans, metrics and logs without the engine's `open_telemetry` module: the guest builds the bodies and the host only sends them.
 
-- `otel.sgd`: the guest.
+- `guest/otel.sgd`: the guest.
 - `tests/otel_gate.gd`: the gate and its planted controls.
 - `tools/otlp_post.exs`: posts a drained body to a collector.
 - `docs/otel.md`: the calls and what differs from the module.
